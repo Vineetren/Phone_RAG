@@ -1,0 +1,216 @@
+[
+  {
+    "id": "1",
+    "name": "VineetPhone A1",
+    "brand": "VineetTech",
+    "price": 8999,
+    "specs": "6.5-inch LCD, Helio G35, 13MP camera, 5000mAh battery, 4GB RAM, 64GB storage"
+  },
+  {
+    "id": "2",
+    "name": "VineetPhone A2",
+    "brand": "VineetTech",
+    "price": 10999,
+    "specs": "6.6-inch LCD, Helio G85, 50MP camera, 5000mAh battery, 4GB RAM, 128GB storage"
+  },
+  {
+    "id": "3",
+    "name": "VineetPhone M1",
+    "brand": "VineetTech",
+    "price": 15999,
+    "specs": "6.6-inch IPS LCD, Snapdragon 680, 50MP camera, 5000mAh battery, 6GB RAM"
+  },
+  {
+    "id": "4",
+    "name": "VineetPhone M2",
+    "brand": "VineetTech",
+    "price": 18999,
+    "specs": "6.67-inch AMOLED, Snapdragon 695, 64MP camera, 5000mAh battery, 6GB RAM"
+  },
+  {
+    "id": "5",
+    "name": "VineetPhone M3",
+    "brand": "VineetTech",
+    "price": 21999,
+    "specs": "6.67-inch AMOLED 120Hz, Dimensity 7050, 64MP camera, 5000mAh battery, 8GB RAM"
+  },
+  {
+    "id": "6",
+    "name": "VineetPhone M4",
+    "brand": "VineetTech",
+    "price": 24999,
+    "specs": "6.78-inch AMOLED 120Hz, Snapdragon 7 Gen 1, 108MP camera, 5000mAh battery, 8GB RAM"
+  },
+  {
+    "id": "7",
+    "name": "VineetPhone P1",
+    "brand": "VineetTech",
+    "price": 29999,
+    "specs": "6.78-inch AMOLED 120Hz, Snapdragon 7 Gen 3, 50MP camera, 5000mAh battery, 8GB RAM"
+  },
+  {
+    "id": "8",
+    "name": "VineetPhone P2",
+    "brand": "VineetTech",
+    "price": 34999,
+    "specs": "6.78-inch AMOLED 120Hz, Dimensity 8200, 50MP camera, 5000mAh battery, 12GB RAM"
+  },
+  {
+    "id": "9",
+    "name": "VineetPhone P3",
+    "brand": "VineetTech",
+    "price": 39999,
+    "specs": "6.8-inch AMOLED 120Hz, Snapdragon 8 Gen 1, 50MP camera, 4800mAh battery, 12GB RAM"
+  },
+  {
+    "id": "10",
+    "name": "VineetPhone P4",
+    "brand": "VineetTech",
+    "price": 44999,
+    "specs": "6.8-inch AMOLED 120Hz, Snapdragon 8 Gen 2, 50MP camera, 5000mAh battery, 12GB RAM"
+  },
+
+  {
+    "id": "11",
+    "name": "VineetPhone X1",
+    "brand": "VineetTech",
+    "price": 54999,
+    "specs": "6.8-inch AMOLED LTPO, Snapdragon 8 Gen 2, 64MP camera, 5000mAh battery, 12GB RAM"
+  },
+  {
+    "id": "12",
+    "name": "VineetPhone X2",
+    "brand": "VineetTech",
+    "price": 64999,
+    "specs": "6.8-inch AMOLED LTPO, Snapdragon 8 Gen 3, 50MP camera with OIS, 5000mAh battery, 12GB RAM"
+  },
+  {
+    "id": "13",
+    "name": "VineetPhone X3",
+    "brand": "VineetTech",
+    "price": 74999,
+    "specs": "6.8-inch AMOLED LTPO, Snapdragon 8 Gen 3, 50MP triple camera, 5200mAh battery, 16GB RAM"
+  },
+  {
+    "id": "14",
+    "name": "VineetPhone Ultra 1",
+    "brand": "VineetTech",
+    "price": 89999,
+    "specs": "6.8-inch AMOLED LTPO, Snapdragon 8 Gen 3, 108MP camera with OIS, 5000mAh battery, 16GB RAM"
+  },
+  {
+    "id": "15",
+    "name": "VineetPhone Ultra 2",
+    "brand": "VineetTech",
+    "price": 109999,
+    "specs": "6.9-inch AMOLED LTPO, Snapdragon 8 Gen 3, 200MP camera, 5500mAh battery, 16GB RAM"
+  },
+
+  {
+    "id": "16",
+    "name": "AlphaPhone Lite",
+    "brand": "AlphaTech",
+    "price": 9999,
+    "specs": "6.5-inch LCD, Helio G37, 13MP camera, 5000mAh battery, 4GB RAM"
+  },
+  {
+    "id": "17",
+    "name": "AlphaPhone Core",
+    "brand": "AlphaTech",
+    "price": 17999,
+    "specs": "6.6-inch AMOLED, Dimensity 6020, 50MP camera, 5000mAh battery, 6GB RAM"
+  },
+  {
+    "id": "18",
+    "name": "AlphaPhone Pro",
+    "brand": "AlphaTech",
+    "price": 27999,
+    "specs": "6.78-inch AMOLED 120Hz, Snapdragon 7 Gen 3, 50MP camera, 5000mAh battery, 8GB RAM"
+  },
+  {
+    "id": "19",
+    "name": "AlphaPhone Max",
+    "brand": "AlphaTech",
+    "price": 49999,
+    "specs": "6.8-inch AMOLED LTPO, Snapdragon 8 Gen 2, 64MP camera, 5000mAh battery, 12GB RAM"
+  },
+  {
+    "id": "20",
+    "name": "AlphaPhone Ultra",
+    "brand": "AlphaTech",
+    "price": 99999,
+    "specs": "6.9-inch AMOLED LTPO, Snapdragon 8 Gen 3, 200MP camera, 5500mAh battery, 16GB RAM"
+  },
+
+  {
+    "id": "21",
+    "name": "NovaPhone Lite",
+    "brand": "NovaTech",
+    "price": 8999,
+    "specs": "6.5-inch LCD, Helio G35, 13MP camera, 5000mAh battery, 4GB RAM"
+  },
+  {
+    "id": "22",
+    "name": "NovaPhone M1",
+    "brand": "NovaTech",
+    "price": 19999,
+    "specs": "6.67-inch AMOLED, Dimensity 7050, 64MP camera, 5000mAh battery, 8GB RAM"
+  },
+  {
+    "id": "23",
+    "name": "NovaPhone M2",
+    "brand": "NovaTech",
+    "price": 22999,
+    "specs": "6.78-inch AMOLED 120Hz, Snapdragon 7 Gen 1, 64MP camera, 5000mAh battery, 8GB RAM"
+  },
+  {
+    "id": "24",
+    "name": "NovaPhone Pro",
+    "brand": "NovaTech",
+    "price": 39999,
+    "specs": "6.8-inch AMOLED 120Hz, Snapdragon 8 Gen 2, 50MP camera, 5000mAh battery, 12GB RAM"
+  },
+  {
+    "id": "25",
+    "name": "NovaPhone Ultra",
+    "brand": "NovaTech",
+    "price": 89999,
+    "specs": "6.9-inch AMOLED LTPO, Snapdragon 8 Gen 3, 200MP camera, 5500mAh battery, 16GB RAM"
+  },
+
+  {
+    "id": "26",
+    "name": "ZenPhone Lite",
+    "brand": "ZenTech",
+    "price": 7999,
+    "specs": "6.4-inch LCD, Helio G25, 13MP camera, 5000mAh battery, 3GB RAM"
+  },
+  {
+    "id": "27",
+    "name": "ZenPhone Core",
+    "brand": "ZenTech",
+    "price": 14999,
+    "specs": "6.6-inch IPS LCD, Snapdragon 680, 50MP camera, 5000mAh battery, 6GB RAM"
+  },
+  {
+    "id": "28",
+    "name": "ZenPhone Pro",
+    "brand": "ZenTech",
+    "price": 25999,
+    "specs": "6.78-inch AMOLED 120Hz, Snapdragon 7 Gen 3, 50MP camera, 5200mAh battery, 8GB RAM"
+  },
+  {
+    "id": "29",
+    "name": "ZenPhone Max",
+    "brand": "ZenTech",
+    "price": 45999,
+    "specs": "6.8-inch AMOLED 120Hz, Snapdragon 8 Gen 2, 64MP camera, 5000mAh battery, 12GB RAM"
+  },
+  {
+    "id": "30",
+    "name": "ZenPhone Ultra",
+    "brand": "ZenTech",
+    "price": 104999,
+    "specs": "6.9-inch AMOLED LTPO, Snapdragon 8 Gen 3, 200MP camera, 5500mAh battery, 16GB RAM"
+  }
+]
